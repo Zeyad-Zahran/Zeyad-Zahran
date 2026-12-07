@@ -2,7 +2,7 @@
 <h3 align="center"> CEO @ AstraSI</h3>
 
 <p align="center">
-  <img src="https://astra-si.com/favicon.ico" width="100" alt="sard Logo">
+  <img src="https://astra-si.com/favicon.svg" width="100" alt="AstraSI Logo">
 </p>
 
 
